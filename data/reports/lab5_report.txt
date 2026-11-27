@@ -1,0 +1,14 @@
+CISCO LAB 5 - RESTCONF AND NETCONF REPORT
+=============================================
+
+RESTCONF files parsed: 0
+NETCONF files parsed: 0
+
+RESTCONF RESULTS:
+
+NETCONF RESULTS:
+
+CONNECTION STATUS:
+- RESTCONF: Requests returned HTTP 404.
+- NETCONF: Connection to port 830 failed.
+Note: Device comparison could not be completed because the Cisco sandbox connections were unsuccessful.
