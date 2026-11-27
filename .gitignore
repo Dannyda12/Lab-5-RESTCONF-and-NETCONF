@@ -208,3 +208,6 @@ __marimo__/
 
 .DS_Store
 .env
+
+# Keep the required Lab 5 log
+!logs/lab5.log

@@ -1,0 +1,27 @@
+LAB5_START
+[STEP 2] Dev Container Started
+PKG_OK: requests
+PKG_OK: ncclient
+2026-11-26 17:19:21,674 RESTCONF_REQ_FAIL:hostname - 404 Client Error: Not Found for url: https://devnetsandboxiosxec8k.cisco.com/restconf/data/Cisco-IOS-XE-native:native/hostname
+2026-11-26 17:19:22,067 RESTCONF_REQ_FAIL:interfaces - 404 Client Error: Not Found for url: https://devnetsandboxiosxec8k.cisco.com/restconf/data/ietf-interfaces:interfaces
+RESTCONF_REQ_FAIL:connection
+RESTCONF_REQ_FAIL:connection
+RESTCONF_REQ_FAIL:connection
+RESTCONF_REQ_FAIL:connection
+RESTCONF_REQ_FAIL:connection
+NETCONF_CONNECT_FAIL
+REPORT_SAVED=lab5_report.txt
+LAB5_END
+NETCONF_CONNECT_FAIL
+2026-11-27 18:53:14,626 ERROR RESTCONF base endpoint returned HTTP 404
+2026-11-27 18:53:14,712 ERROR RESTCONF_REQ_FAIL:hostname - 404 Client Error: Not Found for url: https://devnetsandboxiosxec8k.cisco.com/restconf/data/Cisco-IOS-XE-native:native/hostname
+2026-11-27 18:53:14,796 ERROR RESTCONF_REQ_FAIL:interfaces - 404 Client Error: Not Found for url: https://devnetsandboxiosxec8k.cisco.com/restconf/data/ietf-interfaces:interfaces
+NETCONF_CONNECT_FAIL
+REPORT_SAVED=lab5_report.txt
+REPORT_SAVED=lab5_report.txt
+[STEP 2] Dev Container Started
+PKG_OK: requests
+PKG_OK: ncclient
+PKG_OK: python-dotenv
+PKG_OK: xmltodict
+REPORT_SAVED=lab5_report.txt
